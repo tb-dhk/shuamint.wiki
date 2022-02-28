@@ -5,8 +5,6 @@
 firstly, enter the following into your terminal.
 `$ git clone https://github.com/felixaniverseesaw/shua-mint/`
 
-you're done.
-
 ## setup instructions
 
 ### 1. nordic (theme)
