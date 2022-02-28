@@ -1,11 +1,12 @@
 welcome to shua-mint wiki!
 
 this is honestly just for my own customisation but feel free to install the files included.
+
 do note that this repo is based on linux mint cinnamon 20.
 
 files included:
-[nordic](https://github.com/EliverLara/Nordic) (by EliverLara, full credits to them), used as a theme
-other-files/fonts/inter.ttf, used as the main font for everything except monospace. found on google fonts as [inter](https://fonts.google.com/specimen/Inter).
-other-files/fonts/monospace.ttf, used as the monospace font. 
-other-files/pictures/background.png, used as the desktop background
-other-files/pictures/profile.jpg, used as the profile picture.
+* [nordic](https://github.com/EliverLara/Nordic) (by EliverLara, full credits to them), used as a theme
+* other-files/fonts/inter.ttf, used as the main font for everything except monospace. found on google fonts as [inter](https://fonts.google.com/specimen/Inter).
+* other-files/fonts/monospace.ttf, used as the monospace font. 
+* other-files/pictures/background.png, used as the desktop background
+* other-files/pictures/profile.jpg, used as the profile picture.
