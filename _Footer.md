@@ -1,1 +1,1 @@
-![sample of desktop on completed shua-mint.](https://felixaniverseesaw.github.io/shua-mint/other-files/pictures/sample.png)
+![sample of desktop on completed shua-mint.](https://pasteboard.co/8qXI65iovPDd.png)
