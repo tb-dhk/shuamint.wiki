@@ -1,1 +1,0 @@
-![sample of desktop on completed shua-mint.](https://pasteboard.co/8qXI65iovPDd.png)
