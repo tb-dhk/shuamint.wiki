@@ -10,3 +10,4 @@ files included:
 * other-files/fonts/monospace.ttf, used as the monospace font. 
 * other-files/pictures/background.png, used as the desktop background
 * other-files/pictures/profile.jpg, used as the profile picture.
+* other-files/pictures/sample.png, a sample of the finished product. do note that your finished product may not look the same.
