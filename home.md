@@ -2,7 +2,7 @@
 
 ## this is honestly just for my own customisation but feel free to install the files included.
 
-## do note that this repo is based on linux mint cinnamon 20.
+do note that this repo is based on linux mint cinnamon 20.
 
 ## files included:
 * [nordic](https://github.com/EliverLara/Nordic) (by EliverLara, full credits to them), used as a theme
