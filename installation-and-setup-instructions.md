@@ -17,7 +17,7 @@ firstly, enter the following into your terminal.
    `$ cp -r ~/shua-mint/nordic ~/usr/share/themes`
 
 
-   if you have neither `~/.local/share/themes nor ~/usr/share/themes`, use `$ mkdir` to make either one of the directories.
+   if you have neither `~/.local/share/themes nor ~/usr/share/themes`, use `$ mkdir` to make either one of the directories, then repeat the above instructions.
 
 2. open themes and under the leftmost tab, "themes", change the window borders and controls to "nordic". if you would not like to use the provided desktop image as your desktop background, change the desktop to "nordic" as well.
 
