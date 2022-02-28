@@ -11,6 +11,7 @@ you're done.
 
 ### 1. nordic (theme)
 enter the following into your terminal.
+
 `$ cp -r ~/shua-mint/nordic ~/.local/share/fonts`
 or
 `$ cp -r ~/shua-mint/nordic ~/usr/share/fonts`
