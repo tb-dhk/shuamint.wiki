@@ -1,4 +1,4 @@
-### welcome to shua-mint wiki!
+# welcome to shua-mint wiki!
 
 this is honestly just for my own customisation but feel free to install the files included.
 
