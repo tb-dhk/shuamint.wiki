@@ -41,4 +41,4 @@ note that this is a picrew of my face.
 
    `$ cp -r ~/shua-mint/other-files/images/.face ~/`
 
-### 5. 
+## with that, you should have finished the installation and implementation. thank you for reading!
