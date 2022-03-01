@@ -43,7 +43,9 @@ you should already have a monospace font, so a monospace font has not been provi
 3. open font selection. you should see a box with five rows under the text "font selection". change the font in "default font", "desktop font", "document font" and "window title font" to "inter regular".
 
 ### 3. bloodmoon.jpg (background)
-navigate to shua-mint/other-files/images in the file directory. right-click on bloodmoon.jpg and click "set as wallpaper".
+1. navigate to shua-mint/other-files/images in the file directory
+2. right-click on bloodmoon.jpg 
+3. click "set as wallpaper".
 
 ### 4. .face (pfp)
 note that this is a picrew of my face.
