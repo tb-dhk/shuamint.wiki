@@ -1,5 +1,3 @@
-# welcome to shua-mint wiki!
-
 this is honestly just for my own customisation but feel free to install the files included.
 
 do note that this repo is based on linux mint cinnamon 20 and may look drastically different in other linux distros.
