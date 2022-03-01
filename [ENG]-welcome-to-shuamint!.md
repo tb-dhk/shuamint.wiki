@@ -1,7 +1,3 @@
-this is just for my own customisation but feel free to install the files included.
-
-do note that this repo is based on linux mint cinnamon 20 and may look drastically different in other linux distros.
-
 ## files included:
 * [nordic](https://github.com/EliverLara/Nordic) (by EliverLara, full credits to them), used as a theme
 * other-files/fonts/inter.ttf, used as the main font for everything except monospace. found on google fonts as [inter](https://fonts.google.com/specimen/Inter). the variation used in this repo is inter regular.
