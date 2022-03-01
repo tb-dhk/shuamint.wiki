@@ -1,1 +1,0 @@
-# note: translation still in progress 아직 번역 중
