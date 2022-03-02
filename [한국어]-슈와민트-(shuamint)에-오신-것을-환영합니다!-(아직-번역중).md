@@ -1,7 +1,7 @@
 # note: translation still in progress 아직 번역중
 ## 포함되는 파일:
 * [nordic](https://github.com/EliverLara/Nordic): EliverLara님이 만든 테마입니다.
-* other-files/fonts/inter.ttf: 모노스페이스 외의 모두의 주된 서체입니다. 구글서체에 찾을 수 있습니다. [inter](https://fonts.google.com/specimen/Inter). 이 저장소에 사용하는 스타일은 regular 400입니다.
+* other-files/fonts/inter.ttf: 모노스페이스 외의 모두의 주된 서체입니다. [구글서체에](https://fonts.google.com/specimen/Inter) 찾을 수 있습니다. 이 저장소에 사용하는 스타일은 regular 400입니다.
 * other-files/images/bloodmoon.png: 데스크톱 배경입니다.
 * other-files/images/.face: 프로필 사진입니다.
 * other-files/images/sample.png: 완제품의 전형입니다. 당신의 완제품이 똑같아 보이지 않을 수도 있는 것을 좀 알아두십시오.
