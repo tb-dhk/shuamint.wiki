@@ -1,14 +1,14 @@
 # note: translation still in progress 아직 번역중
-## files included:
-* [nordic](https://github.com/EliverLara/Nordic) (by EliverLara, full credits to them), used as a theme
-* other-files/fonts/inter.ttf, used as the main font for everything except monospace. found on google fonts as [inter](https://fonts.google.com/specimen/Inter). the variation used in this repo is inter regular.
-* other-files/images/bloodmoon.png, used as the desktop background
-* other-files/images/.face, used as the profile picture.
-* other-files/images/sample.png, a sample of the finished product. do note that your finished product may not look the same.
+## 포함되는 파일:
+* [nordic](https://github.com/EliverLara/Nordic): EliverLara가 만든 테마입니다.
+* other-files/fonts/inter.ttf: 모노스페이스 외의 모두의 주된 서체입니다. 구글서체에 찾을 수 있습니다. [inter](https://fonts.google.com/specimen/Inter). 이 저장소에 사용하는 스타일은 regular 400입니다.
+* other-files/images/bloodmoon.png: 데스크톱 배경입니다.
+* other-files/images/.face: 프로필 사진입니다.
+* other-files/images/sample.png: 완제품의 전형입니다. 당신의 완제품이 똑같아 보이지 않을 수도 있는 것을 좀 알아두십시오.
 
-# installation and setup instructions
+# 설치와 기구 설명
 
-do note, once again, that these instructions are all mint-based. you can choose to follow all of the instructions or replace the files with your own from time to time.
+또 다시는, 이 저장소는 시나몬20 이상에 알맞는 것을 알아두십시오. 설명을 다 따르셔도 되는데 파일을 당신의 파일로 바꾸셔도 됩니다.
 
 ## installation (cloning) instructions
 
