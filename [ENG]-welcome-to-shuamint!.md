@@ -12,16 +12,16 @@ do note, once again, that these instructions are all mint-based. you can choose 
 ## installation (cloning) instructions
 
 firstly, enter the following into your terminal.
-`$ git clone https://github.com/felixaniverseesaw/shua-mint/`
+`$ git clone https://github.com/felixaniverseesaw/shuamint/`
 
 ## setup instructions
 
 ### 1. nordic (theme)
 1. enter the following into your terminal.
 
-   `$ cp -r ~/shua-mint/nordic ~/.local/share/themes`
+   `$ cp -r ~/shuamint/nordic ~/.local/share/themes`
    or
-   `$ cp -r ~/shua-mint/nordic ~/usr/share/themes`
+   `$ cp -r ~/shuamint/nordic ~/usr/share/themes`
 
 
    if you have neither `~/.local/share/themes nor ~/usr/share/themes`, use `$ mkdir` to make either one of the directories, then repeat the above instructions.
@@ -39,7 +39,7 @@ you should already have a monospace font, so a monospace font has not been provi
 3. open font selection. you should see a box with five rows under the text "font selection". change the font in "default font", "desktop font", "document font" and "window title font" to "inter regular".
 
 ### 3. bloodmoon.jpg (background)
-1. navigate to shua-mint/other-files/images in the file directory
+1. navigate to shuamint/other-files/images in the file directory
 2. right-click on bloodmoon.jpg 
 3. click "set as wallpaper".
 
@@ -48,6 +48,6 @@ note that this is a picrew of my face.
 
 1. enter the following into your terminal.
 
-   `$ cp -r ~/shua-mint/other-files/images/.face ~/`
+   `$ cp -r ~/shuamint/other-files/images/.face ~/`
 
 ## with that, you should have finished the installation and implementation. thank you for reading!
