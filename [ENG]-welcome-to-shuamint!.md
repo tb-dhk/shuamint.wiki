@@ -18,8 +18,9 @@ firstly, enter the following into your terminal.
 ## setup instructions
 
 ### 1. nordic (theme)
-1. enter the following into your terminal.
+enter the following into your terminal.
 
+1. 
    `$ git clone https://github.com/EliverLara/Nordic`
 
 2.
