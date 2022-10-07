@@ -24,9 +24,9 @@ enter the following into your terminal.
    `$ git clone https://github.com/EliverLara/Nordic`
 
 2.
-   `$ mv ~/Nordic ~/.local/share/themes`
+   `$ mv ./Nordic ~/.local/share/themes`
    or
-   `$ mv ~/Nordic ~/usr/share/themes`
+   `$ mv ./Nordic ~/usr/share/themes`
 
 
    if you have neither `~/.local/share/themes nor ~/usr/share/themes`, use `$ mkdir` to make either one of the directories, then repeat the above instructions.
