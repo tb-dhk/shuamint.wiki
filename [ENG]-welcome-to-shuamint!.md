@@ -20,9 +20,12 @@ firstly, enter the following into your terminal.
 ### 1. nordic (theme)
 1. enter the following into your terminal.
 
-   `$ cp -r ~/shuamint/Nordic ~/.local/share/themes`
+   `$ git clone https://github.com/EliverLara/Nordic`
+
+2.
+   `$ cp -r ~/Nordic ~/.local/share/themes`
    or
-   `$ cp -r ~/shuamint/Nordic ~/usr/share/themes`
+   `$ cp -r ~/Nordic ~/usr/share/themes`
 
 
    if you have neither `~/.local/share/themes nor ~/usr/share/themes`, use `$ mkdir` to make either one of the directories, then repeat the above instructions.
