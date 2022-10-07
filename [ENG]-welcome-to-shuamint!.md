@@ -13,7 +13,7 @@ do note, once again, that these instructions are all mint-based. you can choose 
 
 firstly, enter the following into your terminal.
 
-`$ git clone https://github.com/felixaniverseesaw/shuamint/`
+`$ git clone https://github.com/shuu-wasseo/shuamint/`
 
 ## setup instructions
 
