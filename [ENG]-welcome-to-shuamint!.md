@@ -12,6 +12,7 @@ do note, once again, that these instructions are all mint-based. you can choose 
 ## installation (cloning) instructions
 
 firstly, enter the following into your terminal.
+
 `$ git clone https://github.com/felixaniverseesaw/shuamint/`
 
 ## setup instructions
