@@ -1,3 +1,1 @@
-[ENG] welcome to the shua-mint wiki! for more information please visit the [english wiki page](https://github.com/shuu-wasseo/shuamint/wiki/%5BENG%5D-welcome-to-shuamint!).
-
-[한국어] 슈와민트 위키에 오신 것을 환영합니다! 더 알고 싶은 것이 있으시다면 [한국어 위키 페이지](https://github.com/shuu-wasseo/shuamint/wiki/%5B%ED%95%9C%EA%B5%AD%EC%96%B4%5D-%EC%8A%88%EC%99%80%EB%AF%BC%ED%8A%B8-(shuamint)%EC%97%90-%EC%98%A4%EC%8B%A0-%EA%B2%83%EC%9D%84-%ED%99%98%EC%98%81%ED%95%A9%EB%8B%88%EB%8B%A4!-(%EC%95%84%EC%A7%81-%EB%B2%88%EC%97%AD%EC%A4%91)) 방문해보세요.
+welcome to the shua-mint wiki! for more information please visit the [english wiki page](https://github.com/tb-dhk/shuamint/wiki/%5BENG%5D-welcome-to-shuamint!).
